@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Runtime / machine-local
+settings.json
+steam-desktop-backup/
+*.lock
+/tmp/
+
+# Proprietary Steamworks binary — fetch/install separately if needed
+steamworks/libsteam_api.so
+
+# Editor / OS junk
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
